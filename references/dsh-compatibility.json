@@ -4,15 +4,15 @@
     "repository": "deepseek-ai/deepseek-harness",
     "repository_url": "https://github.com/deepseek-ai/deepseek-harness",
     "default_branch": "master",
-    "latest_commit": "22f5e5ba5fe4990824a6d5101e75d752763d9ac0",
-    "latest_commit_url": "https://github.com/deepseek-ai/deepseek-harness/commit/22f5e5ba5fe4990824a6d5101e75d752763d9ac0",
-    "latest_commit_at": "2026-12-26T04:53:28Z",
-    "repository_pushed_at": "2026-12-26T07:13:52Z",
+    "latest_commit": "a27af8b2726eccfcbdbffc1c79b5100248bb81bc",
+    "latest_commit_url": "https://github.com/deepseek-ai/deepseek-harness/commit/a27af8b2726eccfcbdbffc1c79b5100248bb81bc",
+    "latest_commit_at": "2026-12-26T15:42:48Z",
+    "repository_pushed_at": "2026-12-26T16:13:33Z",
     "github_release": null,
     "npm": {
       "package": "@deepseek-ai/dsh",
-      "version": "0.3.0-rc.4",
-      "published_at": "2026-12-17T12:17:16.542Z",
+      "version": "0.3.0-rc.5",
+      "published_at": "2026-12-23T08:53:49.713Z",
       "url": "https://www.npmjs.com/package/@deepseek-ai%2Fdsh"
     }
   },
