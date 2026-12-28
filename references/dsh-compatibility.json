@@ -11,8 +11,8 @@
     "github_release": null,
     "npm": {
       "package": "@deepseek-ai/dsh",
-      "version": "0.3.0-rc.5",
-      "published_at": "2026-12-23T08:53:49.713Z",
+      "version": "0.4.0-rc.1",
+      "published_at": "2026-12-26T16:31:22.367Z",
       "url": "https://www.npmjs.com/package/@deepseek-ai%2Fdsh"
     }
   },
